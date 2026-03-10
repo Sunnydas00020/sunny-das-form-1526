@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Assignment</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <main class="container">
+    <form class="form-card" novalidate>
+      <fieldset>
+        <legend>Form Assignment</legend>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" />
+          </div>
+
+          <div class="form-group form-group-message">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <div class="form-group form-group-submit">
+            <input type="submit" id="submit-button" value="Submit" />
+          </div>
+        </div>
+      </fieldset>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
